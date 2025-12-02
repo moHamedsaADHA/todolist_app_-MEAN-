@@ -1,0 +1,8 @@
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <input formControlName="text" placeholder="New todo" />
+  <button type="submit">Add</button>
+</form>
+
+<ul>
+  <li *ngFor="let t of todos">{{ t.text }} <small>— {{ t.createdAt | date:'short' }}</small></li>
+</ul>

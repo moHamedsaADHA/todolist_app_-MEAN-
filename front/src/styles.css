@@ -1,0 +1,38 @@
+/* Global styles — keep minimal and readable */
+:root{
+	--bg: #f6f8fa;
+	--card: #ffffff;
+	--muted: #6b7280;
+	--accent: #2563eb;
+	--accent-hover: #1e40af;
+}
+html,body{height:100%;}
+body {
+	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background: var(--bg);
+	margin: 0;
+	padding: 24px;
+	color: #111827;
+}
+
+.app-shell{
+	max-width: 720px;
+	margin: 24px auto;
+	padding: 20px;
+}
+
+h1 {
+	font-size: 1.5rem;
+	margin: 0 0 12px 0;
+}
+
+.card{
+	background: var(--card);
+	border-radius: 10px;
+	box-shadow: 0 1px 3px rgba(16,24,40,0.05), 0 1px 2px rgba(16,24,40,0.06);
+	padding: 18px;
+}
+
+/* Small helper */
+.muted{ color: var(--muted); font-size: 0.9rem }
+

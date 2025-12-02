@@ -1,0 +1,52 @@
+/* Component styles for Todo */
+.todo-form{
+	display:flex;
+	gap:8px;
+	align-items:center;
+}
+
+.todo-input{
+	flex:1 1 auto;
+	padding: 10px 12px;
+	border: 1px solid #e6e9ee;
+	border-radius: 8px;
+	font-size: 0.95rem;
+	outline: none;
+}
+.todo-input:focus{ border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37,99,235,0.08); }
+
+.btn-add{
+	background: var(--accent);
+	color: white;
+	border: none;
+	padding: 10px 14px;
+	border-radius: 8px;
+	cursor: pointer;
+	font-weight: 600;
+}
+.btn-add:hover{ background: var(--accent-hover); }
+
+.todo-list{ margin-top:16px; list-style:none; padding:0; }
+.todo-item{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	padding:10px 12px;
+	margin-bottom:10px;
+	border-radius:8px;
+	background: linear-gradient(180deg, rgba(246,248,250,0.8), rgba(255,255,255,0.6));
+	border: 1px solid #eef2f6;
+}
+.todo-text{ font-size:0.98rem; color: #0f172a }
+.todo-meta{ font-size:0.8rem; color: var(--muted); margin-left:8px }
+
+/* Fallbacks for existing template (no class attributes) */
+form[formGroup] { display:flex; gap:8px; align-items:center; }
+input[formControlName], input { padding:10px 12px; border:1px solid #e6e9ee; border-radius:8px; flex:1 1 auto; font-size:0.95rem }
+input:focus{ border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37,99,235,0.08); }
+button[type="submit"], button { background:var(--accent); color:#fff; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; font-weight:600 }
+button:hover{ background:var(--accent-hover) }
+ul { margin-top:16px; list-style:none; padding:0 }
+ul li { display:flex; justify-content:space-between; align-items:center; padding:10px 12px; margin-bottom:10px; border-radius:8px; background:#fff; border:1px solid #eef2f6 }
+ul li small { color:var(--muted); font-size:0.8rem; margin-left:8px }
+
